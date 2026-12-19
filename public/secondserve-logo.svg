@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="48" viewBox="0 0 280 48" fill="none">
+  <title>SecondServe</title>
+  <path d="M17.3 41.5C8.7 32.6 9.7 18.2 22.8 5.2c5.2 12.7 2.4 27.1-5.5 36.3Z" fill="#287755"/>
+  <path d="M17.3 41.5C15.9 29.5 18.2 16.8 22.8 5.2" stroke="#B6D7B3" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="35" y="35" fill="#145A48" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-weight="700" letter-spacing="-1.2">SecondServe</text>
+</svg>
